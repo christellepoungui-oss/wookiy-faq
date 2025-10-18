@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FAQ – WOOKIY</title>
+<style>
+  body{margin:0;padding:40px;background:#fff;font-family:Poppins,Arial,sans-serif;color:#333;}
+  .faq-container{max-width:800px;margin:0 auto;}
+  .faq-title{text-align:center;font-size:28px;font-weight:700;margin-bottom:30px;color:#222;letter-spacing:.5px}
+  .faq-item{border-bottom:1px solid #e0e0e0;padding:14px 0}
+  .faq-question{cursor:pointer;font-size:18px;font-weight:600;display:flex;justify-content:space-between;align-items:center;color:#444;transition:color .3s}
+  .faq-question:hover{color:#ff914d}
+  .faq-answer{display:none;padding-top:10px;font-size:16px;color:#555;line-height:1.6}
+  .faq-icon{font-weight:700;font-size:20px;color:#ff914d}
+  .faq-answer.show{display:block;animation:fade .35s ease}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+</style>
+</head>
+<body>
+  <div class="faq-container">
+    <div class="faq-title">❓ Foire Aux Questions – WOOKIY</div>
+
+    <!-- Réutilise/édite les items ci-dessous si besoin -->
+    <div class="faq-item">
+      <div class="faq-question"><span>Comment vais-je recevoir mon kit DIY ?</span><span class="faq-icon">+</span></div>
+      <div class="faq-answer">Email avec lien de téléchargement (PDF) quelques minutes après l’achat.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question"><span>Sous quel format sont les kits ?</span><span class="faq-icon">+</span></div>
+      <div class="faq-answer">PDF haute qualité, imprimables et consultables à vie.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question"><span>Combien de temps avant de recevoir mon kit ?</span><span class="faq-icon">+</span></div>
+      <div class="faq-answer">Envoi quasi-instantané 💌 (généralement sous 5 minutes).</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question"><span>Je n’ai pas reçu mon kit, que faire ?</span><span class="faq-icon">+</span></div>
+      <div class="faq-answer">Vérifiez SPAM/Promotions, sinon écrivez-nous à contact@wookiy.com.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question"><span>Puis-je imprimer mon kit ?</span><span class="faq-icon">+</span></div>
+      <div class="faq-answer">Oui, optimisé pour une impression nette en A4 (maison ou imprimeur).</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question"><span>Les kits sont-ils adaptés aux débutants ?</span><span class="faq-icon">+</span></div>
+      <div class="faq-answer">Tout à fait : étapes détaillées, visuels explicatifs, astuces.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question"><span>Y a-t-il un matériel spécifique à avoir ?</span><span class="faq-icon">+</span></div>
+      <div class="faq-answer">Majoritairement des outils simples. Tout besoin spécial est indiqué.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question"><span>Que faire si je me retrouve bloqué pendant la réalisation ?</span><span class="faq-icon">+</span></div>
+      <div class="faq-answer">Contacte notre assistance (mail dans le kit) avec photos/description : on te guide.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question"><span>Proposez-vous un accompagnement pas à pas ?</span><span class="faq-icon">+</span></div>
+      <div class="faq-answer">Oui : vidéo tutorielle ou guide illustré. Upgrade possible.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question"><span>Puis-je partager mes réalisations / poser des questions à la communauté ?</span><span class="faq-icon">+</span></div>
+      <div class="faq-answer">Oui ❤️ : rejoins-nous sur Instagram/Facebook.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question"><span>Puis-je offrir un kit en cadeau ?</span><span class="faq-icon">+</span></div>
+      <div class="faq-answer">Oui 🎁 : email du destinataire ou impression du kit.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question"><span>Les kits sont-ils utilisables plusieurs fois ?</span><span class="faq-icon">+</span></div>
+      <div class="faq-answer">Accès à vie. Refaire, personnaliser, adapter autant que voulu.</div>
+    </div>
+  </div>
+
+<script>
+document.querySelectorAll('.faq-question').forEach(q=>{
+  q.addEventListener('click', ()=>{
+    const ans = q.nextElementSibling;
+    const icon = q.querySelector('.faq-icon');
+    const wasOpen = ans.classList.contains('show');
+    document.querySelectorAll('.faq-answer').forEach(a=>a.classList.remove('show'));
+    document.querySelectorAll('.faq-icon').forEach(i=>i.textContent = '+');
+    if(!wasOpen){ ans.classList.add('show'); icon.textContent = '–'; }
+  });
+});
+</script>
+</body>
+</html>
